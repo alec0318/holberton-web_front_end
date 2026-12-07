@@ -4,3 +4,4 @@
 3-index.html: Added header, main, footer to the website
 article.html: adds the aside tag
 5-index.html: adds various sections to the html website 
+6-index.html: adds article tags inside the section tags
